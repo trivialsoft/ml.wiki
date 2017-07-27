@@ -31,6 +31,6 @@ anyproperty:SD        |Selecciona solo las propiedades del tipo DELETE
 anyproperty:[OBJECTTYPE]  |Donde OBJECTTYPE es un Modelo Selecciona las propiedad de ese Tipo
 anypropertyobject.first|Selecciona solo la primera propiedad objeto
 +[PROPERTY_GROUP]|Selecciona un grupo de propiedades
-!+[PROPERTY_GROUP]|Excluye un grupo de propiedades
++![PROPERTY_GROUP]|Excluye un grupo de propiedades
 ![PROPERTY_NAME]|Excluye explicitamente una propiedad
 ![QUERYKEY_NAME]|Excluye explicitamente por querykey
