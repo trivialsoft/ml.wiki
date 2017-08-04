@@ -30,6 +30,7 @@ anyproperty:SU        |Selecciona solo las propiedades del tipo UPDATE
 anyproperty:SD        |Selecciona solo las propiedades del tipo DELETE
 anyproperty:[OBJECTTYPE]  |Donde OBJECTTYPE es un Modelo Selecciona las propiedad de ese Tipo
 anypropertyobject.first|Selecciona solo la primera propiedad objeto
+anyproperty.last | Selecciona la ultima propiedad del modelo
 +[PROPERTY_GROUP]|Selecciona un grupo de propiedades
 +![PROPERTY_GROUP]|Excluye un grupo de propiedades
 ![PROPERTY_NAME]|Excluye explicitamente una propiedad
