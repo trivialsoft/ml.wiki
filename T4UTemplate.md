@@ -1,1 +1,1 @@
-Los temolates son archivos de texto plano de un lenguaje de programación especifico ,estos templates pueden incluir otros templates usando la instrucción fill
+Los templates son archivos de texto plano de un lenguaje de programación especifico ,estos templates pueden incluir otros templates usando la instrucción fill
