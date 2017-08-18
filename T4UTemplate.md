@@ -12,7 +12,7 @@
 > La seción **fill** permite incrustar otro template:
 * Donde **TEMPLATE_NAME** se refiere al nombre template.
 > La sección **with** permite seleccionar propiedades mediante una o mas instrucciones PQL:
-* Donde **PQL_INSTRUCTION** se refiere a una instrucción **PQL** válida.
+* Donde **PQL_INSTRUCTION** se refiere a una instrucción **[PQL](PQL)** válida.
 
 > La sección **join** permite concatenar las propiedades con un texto: 
 * Donde **CONCATENATOR_TEXT** se refiere a un texto de concatenación.
