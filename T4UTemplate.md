@@ -3,7 +3,7 @@
 
 > Los templates son archivos de texto con 
 > extensión .tpl, los cuales contienen código fuente de un lenguaje de programación con
-> una sintáxis especial, para incluir otros templates se usa la instrucción  **fill**, la 
+> una sintaxis especial, para incluir otros templates se usa la instrucción  **fill**, la 
 > cual tiene la siguiente estructura y elementos:
 
 ```ml
