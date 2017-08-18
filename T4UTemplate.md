@@ -7,7 +7,8 @@
 > cual tiene la siguiente estructura y elementos:
 
 ```ml
-{fill(TEMPLATE_NAME)with(PQL_INSTRUCTION_1|...|PQL_INSTRUCTION_n)join(CONCATENATOR_TEXT)}
+{fill(TEMPLATE_NAME)with(PQL_INSTRUCTION_1|...|PQL_INSTRUCTION_n)
+join(CONCATENATOR_TEXT)}
 ``` 
 > La seción **fill** permite incrustar otro template:
 * Donde **TEMPLATE_NAME** se refiere al nombre template.
