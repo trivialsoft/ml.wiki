@@ -3,7 +3,7 @@
 Por: Antonio Ramírez Santander
 
 * El lenguaje **PQL(Property Query Language)** es un lenguaje auxiliar 
-de selección de propiedades de un modelo **ML**, el cual permite seleccionar ciertas propiedades de un modelo en una instruccion **fill** dentro de un **template T4U**, a continuación se muestra las palabras claves que lo conforman.
+de selección de propiedades de un modelo **ML**, el cual permite seleccionar ciertas propiedades de un modelo en una instruccion **fill** dentro de un **[T4U Template](T4UTemplate)**, a continuación se muestra las palabras claves que lo conforman.
 
 |Instruccion|Utilidad
 ------------|--------
