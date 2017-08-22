@@ -51,6 +51,7 @@ Los nombre y selección de los archivos se considera de la siguiente manera:
 **{type.plural}**| Nombre del tipo en plural.
 **{position}**| Posición numérica.
 **{abcposition}**| Posición alfabética.
+**{type.length}**| Longitud si es un string de longitud determinada.
 
 ## Template Defaults...
 ## Grupos de Propiedades...
